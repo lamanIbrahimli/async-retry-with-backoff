@@ -1,0 +1,19 @@
+{
+  "name": "retrywithbackoff",
+  "version": "1.0.0",
+  "description": "A small, framework-agnostic utility for retrying async operations\r using exponential backoff.",
+  "main": "index.js",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "dev": "ts-node examples/fetchExample.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
